@@ -1,0 +1,22 @@
+# Alfredo Valverde
+
+> Senior Software & Data Engineer · AI-Assisted Development & Prompt Engineering. Mexico, 100% remote. Open to a remote role or contract work.
+
+Senior software and data engineer with 8+ years building production data platforms, cloud-native backends and real-time event-driven systems, now focused on AI engineering. I work with AI agents many hours a day and apply them in production: as sole engineer on Rossby Energy's platform, and now as a Big Data Python Developer at Tata Consultancy Services, where I resolve in hours issues that would usually take days. Consultant mindset: I find the need behind the request and flag what nobody asked about. I ship production-ready work without supervision and am open to leading international, multidisciplinary teams. A mathematics background lets me master complex domains quickly (climate science, algorithmic trading). 100% remote since 2020; C1 English, native Spanish.
+
+## Resume
+- [Web page](https://alfredo-valverde.github.io/): full resume in HTML, with schema.org Person data
+- [PDF](https://alfredo-valverde.github.io/Alfredo_Valverde_Resume.pdf): 2-page printable resume
+- [resume.json](https://alfredo-valverde.github.io/resume.json): full structured resume in the JSON Resume format (jsonresume.org)
+
+## Current roles
+- Big Data Python Developer (AI-Assisted Engineering), Tata Consultancy Services (Jul 2026 – Present)
+- Independent Software Consultant (Oct 2022 – Present)
+
+## Contact
+- Email: xasif@ciencias.unam.mx
+- [LinkedIn](https://www.linkedin.com/in/alfredo-valverde-5342549b)
+- [Stack Overflow](https://stackoverflow.com/users/9106179/dr-potato)
+- [GitHub](https://github.com/gitDrPotato2)
+
+Last updated 2026-12-13 (resume v6.2).
